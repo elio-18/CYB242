@@ -1,0 +1,3 @@
+Computer programming is an important skill in modern technology.
+Students learn how to write code, solve problems, and develop software applications.
+This text file will be used to test the random monoalphabet cipher program.
